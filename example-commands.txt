@@ -1,0 +1,17 @@
+# Example Commands for Voice-Controlled Dev Agent
+#
+# This file shows example commands you can use with Wispr Flow
+# Copy any of these to ~/.wispr-commands.txt or use them as inspiration
+#
+# The agent processes the most recent command (last line) when the file changes
+
+Create a new React component called UserProfile
+Fix all TypeScript errors in the current directory
+Add error handling to the API client
+Write unit tests for the AuthService class
+Refactor the payment processing function to use async/await
+Add JSDoc comments to all exported functions in utils.ts
+Update the README with installation instructions
+Create a new API endpoint for user registration
+Optimize the database queries in the user service
+Add loading states to all async components
